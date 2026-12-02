@@ -3,17 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Arizona RP | Vegas+</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY0ZjhiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZjODU3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwZDBiMTQiLz48cGF0aCBkPSJNMzIgMTBsMTYgNnYxM2MwIDEwLTcgMTctMTYgMjEtOS00LTE2LTExLTE2LTIxVjE2eiIgZmlsbD0idXJsKCNnKSIvPjxwYXRoIGQ9Ik0zMiAyNHYxNk0yNCAzMmgxNiIgc3Ryb2tlPSIjMGQwYjE0IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==">
-<link rel="icon" type="image/png" sizes="64x64" href="data:image/png;base64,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">
-<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<title>Arizona RP | Vegas+ — Технические работы</title>
 <meta name="theme-color" content="#08070d">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGRlZnM+PGxpbmVhckdyYWRpZW50IGlkPSJnIiB4MT0iMCIgeTE9IjAiIHgyPSIxIiB5Mj0iMSI+PHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjZmY0ZjhiIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZjODU3Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTYiIGZpbGw9IiMwZDBiMTQiLz48cGF0aCBkPSJNMzIgMTBsMTYgNnYxM2MwIDEwLTcgMTctMTYgMjEtOS00LTE2LTExLTE2LTIxVjE2eiIgZmlsbD0idXJsKCNnKSIvPjxwYXRoIGQ9Ik0zMiAyNHYxNk0yNCAzMmgxNiIgc3Ryb2tlPSIjMGQwYjE0IiBzdHJva2Utd2lkdGg9IjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==">
 <style>
-/* Layout: тонкая шапка с профилем; героиный блок (суть, спецификация сервиса, окно заявки); кабинет игрока; процесс; администрации; безопасность; вопросы; подвал. Стиль: тёмный, сдержанный, тонкие линии, акцент розовый только на действиях. */
 :root {
   --bg: #08070d;
   --bg-2: #0c0a13;
@@ -29,1089 +25,313 @@
   --accent-ink: #19040d;
   --gold: #e8b85a;
   --ok: #4fd6a0;
-  --err: #ff7a7a;
   --blue: #5865f2;
-  --shadow: 0 30px 80px -40px rgba(0, 0, 0, .8);
   --f-display: "Unbounded", "Arial Black", system-ui, sans-serif;
   --f-body: "Manrope", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --f-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --f-mono: "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace;
   color-scheme: dark;
-}
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) {
-    --bg: #f6f4fa; --bg-2: #efecf5; --surface: #ffffff; --surface-2: #f3f0f8; --line: #e3deec; --line-2: #cfc8de;
-    --fg: #17132a; --muted: #5f5876; --faint: #8b84a1; --accent: #d6246b; --accent-2: #b71c5a; --accent-ink: #ffffff;
-    --gold: #946205; --ok: #0d8c5a; --err: #c92a2a; --shadow: 0 30px 70px -40px rgba(60, 40, 110, .35);
-    color-scheme: light;
-  }
-}
-:root[data-theme="light"] {
-  --bg: #f6f4fa; --bg-2: #efecf5; --surface: #ffffff; --surface-2: #f3f0f8; --line: #e3deec; --line-2: #cfc8de;
-  --fg: #17132a; --muted: #5f5876; --faint: #8b84a1; --accent: #d6246b; --accent-2: #b71c5a; --accent-ink: #ffffff;
-  --gold: #946205; --ok: #0d8c5a; --err: #c92a2a; --shadow: 0 30px 70px -40px rgba(60, 40, 110, .35);
-  color-scheme: light;
 }
 
 * { box-sizing: border-box; }
-[hidden] { display: none !important; }
-html { scroll-behavior: smooth; scroll-padding-top: 88px; }
+html { scroll-behavior: smooth; }
 body {
-  background: var(--bg); color: var(--fg); font-family: var(--f-body); font-size: 16px; line-height: 1.6; margin: 0;
-  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 0;
-  overflow-x: hidden; -webkit-font-smoothing: antialiased;
+  margin: 0;
+  min-height: 100svh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--f-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow-x: hidden;
 }
 body::before {
-  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
-  background: radial-gradient(70rem 30rem at 80% -12%, color-mix(in srgb, var(--accent) 13%, transparent), transparent 62%), radial-gradient(50rem 26rem at -10% 8%, color-mix(in srgb, var(--blue) 9%, transparent), transparent 60%);
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(60rem 30rem at 80% -10%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 62%),
+    radial-gradient(45rem 26rem at 10% 110%, color-mix(in srgb, var(--blue) 10%, transparent), transparent 60%);
 }
-a { color: inherit; }
-button, input, textarea { font-family: inherit; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
-.wrap { max-width: 1160px; margin-inline: auto; }
-h1, h2, h3, h4 { text-wrap: balance; margin: 0; }
-p { margin: 0; }
-svg.ic { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex: none; }
-.mono { font-family: var(--f-mono); }
-.eyebrow { font-family: var(--f-mono); font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); display: inline-flex; align-items: center; gap: 10px; }
-.dot { width: 7px; height: 7px; border-radius: 50%; background: var(--ok); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ok) 22%, transparent); animation: pulse 2.4s ease-in-out infinite; flex: none; }
-@keyframes pulse { 50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--ok) 6%, transparent); } }
 
-/* шапка */
-.top { position: sticky; top: 0; z-index: 40; margin-inline: -16px; padding: 0 16px; background: color-mix(in srgb, var(--bg) 78%, transparent); -webkit-backdrop-filter: blur(16px) saturate(1.3); backdrop-filter: blur(16px) saturate(1.3); border-bottom: 1px solid var(--line); }
-.top-in { max-width: 1160px; margin-inline: auto; height: 66px; display: flex; align-items: center; gap: 28px; }
-.logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; font-family: var(--f-display); font-weight: 600; font-size: 15px; letter-spacing: -.01em; white-space: nowrap; }
-.logo img { width: 32px; height: 32px; border-radius: 9px; display: block; }
+.wrap {
+  width: 100%;
+  max-width: 560px;
+  text-align: center;
+  padding-block: 40px;
+}
+
+/* логотип */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: var(--fg);
+  font-family: var(--f-display);
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: -.01em;
+  margin-bottom: 48px;
+}
+.logo img {
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: block;
+}
 .logo i { font-style: normal; color: var(--accent); }
 .logo .sep { color: var(--faint); font-weight: 400; margin-inline: 2px; }
-.nav { display: flex; gap: 2px; margin-left: auto; }
-.nav a { text-decoration: none; color: var(--muted); font-weight: 600; font-size: 14px; padding: 8px 12px; border-radius: 8px; transition: color .2s, background .2s; }
-.nav a:hover { color: var(--fg); background: var(--surface-2); }
-.auth-chip { display: flex; align-items: center; gap: 10px; }
 
-/* кнопки */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; font-weight: 700; font-size: 14.5px; padding: 12px 20px; border-radius: 10px; text-decoration: none; border: 1px solid var(--line-2); background: transparent; color: var(--fg); cursor: pointer; transition: transform .18s, border-color .18s, background .18s, box-shadow .18s, opacity .18s; white-space: nowrap; }
-.btn:hover { border-color: var(--muted); background: var(--surface-2); }
-.btn:active { transform: translateY(1px); }
-.btn.primary { background: var(--accent); color: var(--accent-ink); border-color: transparent; box-shadow: 0 1px 0 rgba(255, 255, 255, .25) inset, 0 12px 28px -14px var(--accent); }
-.btn.primary:hover { background: var(--accent-2); border-color: transparent; }
-.btn.dc { background: var(--blue); color: #fff; border-color: transparent; box-shadow: 0 1px 0 rgba(255, 255, 255, .2) inset, 0 12px 28px -14px var(--blue); }
-.btn.dc:hover { background: #6672f4; border-color: transparent; }
-.btn.dc svg { width: 18px; height: 18px; fill: currentColor; stroke: none; }
-.btn.mini { padding: 8px 14px; font-size: 13.5px; border-radius: 9px; }
-.btn.lg { padding: 14px 24px; font-size: 15.5px; }
-.btn[disabled] { opacity: .38; cursor: not-allowed; box-shadow: none; transform: none; }
-.who { display: flex; align-items: center; gap: 10px; padding: 4px 6px 4px 4px; border: 1px solid var(--line-2); border-radius: 999px; background: var(--surface); cursor: pointer; text-decoration: none; transition: border-color .2s; }
-.who:hover { border-color: var(--muted); }
-.who b { font-size: 13.5px; font-weight: 700; max-width: 130px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.who em { font-style: normal; font-family: var(--f-mono); font-size: 11px; color: var(--muted); padding: 3px 8px; border-radius: 999px; background: var(--surface-2); margin-right: 2px; }
-.ava { width: 30px; height: 30px; border-radius: 50%; background: linear-gradient(135deg, var(--accent), #8b5cf6); color: #fff; display: grid; place-items: center; font-weight: 800; font-size: 13px; overflow: hidden; flex: none; position: relative; }
-.ava img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.ava.big { width: 64px; height: 64px; font-size: 24px; }
-.ava.mid { width: 44px; height: 44px; font-size: 17px; }
-
-/* герой */
-.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.04fr); gap: clamp(32px, 5vw, 72px); align-items: start; padding-block: clamp(36px, 6vw, 84px) 0; }
-.intro h1 { font-family: var(--f-display); font-weight: 600; font-size: clamp(32px, 4.6vw, 56px); line-height: 1.06; letter-spacing: -.035em; margin-block: 22px 22px; }
-.intro h1 em { font-style: normal; background: linear-gradient(100deg, var(--accent), #c084fc); -webkit-background-clip: text; background-clip: text; color: transparent; }
-.lead { color: var(--muted); font-size: clamp(16px, 1.6vw, 18px); max-width: 50ch; }
-.cta { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 30px; }
-.spec { margin: 40px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--line); }
-.spec div { padding: 16px 0; border-bottom: 1px solid var(--line); }
-.spec div:nth-child(odd) { padding-right: 18px; border-right: 1px solid var(--line); }
-.spec div:nth-child(even) { padding-left: 22px; }
-.spec dt { font-family: var(--f-mono); font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); }
-.spec dd { margin: 4px 0 0; font-weight: 700; font-size: 16px; }
-.spec dd small { font-weight: 500; color: var(--muted); font-size: 13px; }
-.note-box { margin-top: 28px; display: grid; gap: 10px; padding: 16px 18px; border-left: 2px solid var(--accent); background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 7%, transparent), transparent); border-radius: 0 10px 10px 0; }
-.note-box p { font-size: 14.5px; color: var(--muted); }
-.note-box p strong { color: var(--fg); }
-
-/* окно заявки */
-.card { position: relative; background: linear-gradient(180deg, var(--surface), var(--bg-2)); border: 1px solid var(--line-2); border-radius: 20px; box-shadow: var(--shadow); min-width: 0; }
-.card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 1px; background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 70%, transparent), transparent); }
-.card-in { padding: clamp(22px, 3.2vw, 34px); }
-.view { display: none; }
-.card[data-state="form"] .v-form, .card[data-state="sending"] .v-sending, .card[data-state="done"] .v-done, .card[data-state="error"] .v-error { display: block; }
-.c-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.c-head h2 { font-size: 20px; font-weight: 800; letter-spacing: -.02em; }
-.c-badge { display: inline-flex; align-items: center; gap: 8px; font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); padding: 5px 11px; border: 1px solid var(--line-2); border-radius: 999px; }
-.c-badge::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--ok); }
-.c-sub { color: var(--muted); font-size: 14.5px; margin-top: 6px; }
-.rail { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 20px; }
-.rail div { height: 3px; border-radius: 99px; background: var(--line); transition: background .4s; }
-.rail div.on { background: var(--accent); }
-
-form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; margin-top: 22px; }
-.sec, .picker, .picker-list, .chips { min-width: 0; }
-.sec { padding-block: 11px; }
-.lb { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--fg); }
-.lb small { font-family: var(--f-mono); font-weight: 400; font-size: 11.5px; color: var(--faint); }
-.ok-mark { opacity: 0; color: var(--ok) !important; transition: opacity .25s; }
-.sec.done .ok-mark { opacity: 1; }
-.sec.done .ok-mark::before { content: "✓ "; }
-.field { position: relative; }
-.field svg { position: absolute; left: 14px; top: 50%; width: 18px; height: 18px; margin-top: -9px; stroke: var(--faint); fill: none; stroke-width: 1.8; stroke-linecap: round; pointer-events: none; }
-.inp { width: 100%; font-size: 15.5px; color: var(--fg); background: var(--bg); border: 1px solid var(--line-2); border-radius: 10px; padding: 13px 14px; transition: border-color .2s, box-shadow .2s; }
-.field .inp { padding-left: 44px; font-weight: 600; }
-.inp.plain { margin-top: 10px; }
-.inp::placeholder, textarea::placeholder { color: var(--faint); }
-.inp:focus, textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
-.inp.bad { border-color: var(--err); }
-.msg { display: none; color: var(--err); font-size: 12.5px; font-weight: 600; margin-top: 6px; }
-.msg.show { display: block; }
-
-.acc-out p { font-size: 13.5px; color: var(--muted); margin-bottom: 12px; }
-.acc-out .btn { width: 100%; }
-.acc-in { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--bg); }
-.acc-in .meta { flex: 1; min-width: 0; }
-.acc-in strong { display: block; font-size: 14.5px; line-height: 1.25; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.acc-in small { display: block; color: var(--faint); font-family: var(--f-mono); font-size: 11px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.linkbtn { border: 0; background: transparent; color: var(--muted); font-size: 12.5px; font-weight: 600; cursor: pointer; padding: 6px 10px; border-radius: 8px; }
-.linkbtn:hover { color: var(--fg); background: var(--surface-2); }
-
-.picker { border: 1px solid var(--line-2); border-radius: 12px; background: var(--bg); overflow: hidden; }
-.picker-q { display: flex; align-items: center; gap: 10px; padding: 0 12px 0 14px; border-bottom: 1px solid var(--line); }
-.picker-q svg { width: 16px; height: 16px; flex: none; stroke: var(--faint); fill: none; stroke-width: 2; stroke-linecap: round; }
-.picker-q input { flex: 1; min-width: 0; background: transparent; border: 0; color: var(--fg); font-size: 14.5px; padding: 12px 0; }
-.picker-q input:focus { outline: none; }
-.picker-list { max-height: 232px; overflow-y: auto; padding: 10px; display: grid; gap: 12px; scrollbar-width: thin; scrollbar-color: var(--line-2) transparent; overscroll-behavior: contain; }
-.grp-t { font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); margin: 2px 2px 8px; }
-.chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
-.chip { display: flex; align-items: center; gap: 10px; text-align: left; padding: 9px 11px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); color: var(--fg); font-size: 13.5px; font-weight: 600; cursor: pointer; min-width: 0; transition: border-color .15s, background .15s; }
-.chip b { font-family: var(--f-mono); font-weight: 400; font-size: 11.5px; color: var(--faint); min-width: 1.6em; }
-.chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; flex: 1; min-width: 0; }
-.chip:hover { border-color: var(--muted); }
-.chip.live { grid-column: span 2; border-color: color-mix(in srgb, var(--ok) 40%, var(--line)); }
-.chip.live em { font-style: normal; font-family: var(--f-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--ok); }
-.chip[aria-checked="true"] { background: color-mix(in srgb, var(--accent) 16%, var(--surface)); border-color: var(--accent); }
-.chip[aria-checked="true"] b { color: var(--accent); }
-.empty { color: var(--muted); font-size: 14px; padding: 4px 2px; }
-
-.ipbox { display: grid; grid-template-columns: 56px minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 10px 12px 10px 10px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--bg); }
-.radar { position: relative; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--line-2); background: radial-gradient(circle, color-mix(in srgb, var(--accent) 22%, transparent) 0 16%, transparent 17%), repeating-radial-gradient(circle, transparent 0 10px, var(--line) 10px 11px); overflow: hidden; justify-self: center; }
-.radar::before { content: ""; position: absolute; inset: 0; background: conic-gradient(from 0deg, transparent 0 72%, color-mix(in srgb, var(--accent) 65%, transparent) 100%); animation: sweep 2s linear infinite; }
-.ipbox[data-ip="found"] .radar::before { animation-duration: 7s; opacity: .45; }
-.ipbox[data-ip="failed"] .radar::before { animation: none; opacity: 0; }
-@keyframes sweep { to { transform: rotate(360deg); } }
-.ipval { font-family: var(--f-mono); font-size: clamp(16px, 2.6vw, 19px); letter-spacing: .02em; overflow-wrap: anywhere; }
-.ipnote { font-size: 12.5px; color: var(--muted); }
-.iprefresh { font-size: 12.5px; font-weight: 600; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--line-2); background: transparent; color: var(--fg); cursor: pointer; }
-.iprefresh:hover { background: var(--surface-2); }
-.manual { display: none; }
-.ipbox[data-ip="failed"] + .manual { display: block; }
-
-.note textarea { width: 100%; min-height: 78px; resize: vertical; font-size: 14.5px; line-height: 1.5; color: var(--fg); background: var(--bg); border: 1px solid var(--line-2); border-radius: 10px; padding: 12px 14px; transition: border-color .2s, box-shadow .2s; }
-.note { position: relative; }
-.note .cnt { position: absolute; right: 12px; bottom: 9px; color: var(--faint); font-family: var(--f-mono); font-size: 11px; pointer-events: none; }
-
-.foot { display: grid; gap: 14px; margin-top: 8px; padding-top: 18px; border-top: 1px solid var(--line); }
-.chk { display: flex; gap: 12px; align-items: flex-start; font-size: 13.5px; line-height: 1.5; cursor: pointer; color: var(--muted); }
-.chk input { appearance: none; -webkit-appearance: none; flex: none; width: 20px; height: 20px; margin: 1px 0 0; border: 1.5px solid var(--line-2); border-radius: 6px; background: var(--bg); display: grid; place-items: center; cursor: pointer; transition: all .2s; }
-.chk input:checked { background: var(--accent); border-color: var(--accent); }
-.chk input:checked::after { content: "✓"; color: var(--accent-ink); font-size: 13px; font-weight: 800; line-height: 1; }
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
-.submit { width: 100%; padding: 15px 22px; font-size: 15.5px; }
-.demo { display: none; align-items: center; gap: 8px; font-size: 12.5px; font-weight: 600; color: var(--gold); padding: 8px 12px; border-radius: 8px; border: 1px dashed color-mix(in srgb, var(--gold) 50%, var(--line)); }
-.demo.on { display: flex; }
-
-/* отправка */
-.v-sending, .v-done, .v-error { text-align: center; padding-block: 18px 6px; }
-.v-sending h2, .v-done h2, .v-error h2 { font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
-.orb { position: relative; width: 84px; height: 84px; margin: 4px auto 26px; }
-.orb .ring { position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--line-2); border-top-color: var(--accent); animation: spin 1s linear infinite; }
-.orb .ring.r2 { inset: 12px; border-top-color: var(--blue); animation-duration: 1.5s; animation-direction: reverse; }
-.orb .core { position: absolute; inset: 32px; border-radius: 50%; background: var(--accent); animation: beat 1.2s ease-in-out infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
-@keyframes beat { 50% { transform: scale(.7); opacity: .7; } }
-.bar { height: 4px; border-radius: 99px; background: var(--line); overflow: hidden; margin: 22px auto 18px; max-width: 340px; }
-.bar i { display: block; height: 100%; width: 0; border-radius: inherit; background: linear-gradient(90deg, var(--accent), #c084fc); transition: width 2.3s cubic-bezier(.3, .6, .3, 1); }
-.bar.full i { width: 100% !important; transition-duration: .35s; }
-.steplist { list-style: none; margin: 0 auto; padding: 0; display: grid; gap: 9px; max-width: 300px; text-align: left; font-size: 14.5px; }
-.steplist li { display: flex; align-items: center; gap: 10px; color: var(--muted); opacity: .5; transition: opacity .3s; }
-.steplist li::before { content: ""; flex: none; width: 15px; height: 15px; border-radius: 50%; border: 2px solid var(--line-2); }
-.steplist li.on { opacity: 1; color: var(--fg); }
-.steplist li.on::before { border-color: var(--accent); border-top-color: transparent; animation: spin .7s linear infinite; }
-.steplist li.ok { opacity: 1; color: var(--fg); }
-.steplist li.ok::before { border-color: var(--ok); background: var(--ok); }
-
-.tick { width: 72px; height: 72px; margin: 2px auto 16px; display: block; overflow: visible; }
-.tick circle { fill: color-mix(in srgb, var(--ok) 12%, transparent); stroke: var(--ok); stroke-width: 3; stroke-dasharray: 302; stroke-dashoffset: 302; transform: rotate(-90deg); transform-origin: 50% 50%; }
-.tick path { fill: none; stroke: var(--ok); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 60; stroke-dashoffset: 60; }
-.card[data-state="done"] .tick circle { animation: draw .7s ease-out forwards; }
-.card[data-state="done"] .tick path { animation: draw .45s .55s ease-out forwards; }
-@keyframes draw { to { stroke-dashoffset: 0; } }
-.v-done .c-sub, .v-error .c-sub { max-width: 44ch; margin-inline: auto; }
-.ticket { margin: 24px auto 0; max-width: 420px; text-align: left; background: var(--bg); border: 1px solid var(--line-2); border-radius: 14px; padding: 18px 20px; display: grid; gap: 14px; }
-.card[data-state="done"] .ticket { animation: print .7s .5s cubic-bezier(.2, .9, .3, 1.1) both; }
-@keyframes print { from { opacity: 0; transform: translateY(-18px); } to { opacity: 1; transform: none; } }
-.t-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-bottom: 14px; border-bottom: 1px dashed var(--line-2); flex-wrap: wrap; }
-.t-head small { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
-.t-id { font-family: var(--f-mono); font-size: 19px; color: var(--accent); letter-spacing: .04em; }
-.ticket dl { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 18px; }
-.ticket dt { font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
-.ticket dd { margin: 2px 0 0; font-weight: 700; font-size: 14.5px; overflow-wrap: anywhere; }
-.ticket dd.mono { font-family: var(--f-mono); font-weight: 500; }
-.t-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; font-size: 12.5px; color: var(--muted); }
-.copy { font-weight: 600; font-size: 12.5px; border: 1px solid var(--line-2); background: transparent; color: var(--fg); padding: 6px 12px; border-radius: 8px; cursor: pointer; }
-.copy:hover { background: var(--surface-2); }
-.copy.ok { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
-.v-done .fine { margin: 14px auto 0; max-width: 44ch; font-size: 13px; color: var(--muted); }
-.v-done .again, .v-error .btn { margin-top: 20px; }
-.errmark { width: 68px; height: 68px; margin: 4px auto 18px; border-radius: 50%; display: grid; place-items: center; font-size: 30px; font-weight: 800; color: var(--err); border: 2px solid var(--err); background: color-mix(in srgb, var(--err) 10%, transparent); font-family: var(--f-display); }
-
-/* разделы */
-section { padding-block: clamp(64px, 8vw, 112px) 0; }
-.sec-head { display: grid; gap: 12px; margin-bottom: clamp(28px, 4vw, 44px); max-width: 64ch; }
-.sec-head h2 { font-family: var(--f-display); font-weight: 600; font-size: clamp(24px, 3.4vw, 38px); letter-spacing: -.03em; line-height: 1.12; }
-.sec-head p { color: var(--muted); }
-
-/* кабинет */
-.pf { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: 20px; align-items: start; }
-.panel { border: 1px solid var(--line-2); border-radius: 18px; background: linear-gradient(180deg, var(--surface), var(--bg-2)); min-width: 0; }
-.pf-id { padding: 26px; display: grid; gap: 20px; }
-.pf-top { display: flex; align-items: center; gap: 16px; }
-.pf-top h3 { font-size: 19px; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
-.pf-top p { font-family: var(--f-mono); font-size: 12px; color: var(--muted); overflow-wrap: anywhere; }
-.pf-kv { margin: 0; display: grid; gap: 0; border-top: 1px solid var(--line); }
-.pf-kv div { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14px; }
-.pf-kv dt { color: var(--muted); }
-.pf-kv dd { margin: 0; font-weight: 700; text-align: right; overflow-wrap: anywhere; }
-.pf-kv dd.mono { font-family: var(--f-mono); font-weight: 500; font-size: 13px; }
-.pf-act { display: grid; gap: 10px; }
-.pf-main { padding: 26px; display: grid; gap: 22px; }
-.pf-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
-.pf-stats div { padding: 16px 18px; background: var(--bg); }
-.pf-stats div + div { border-left: 1px solid var(--line); }
-.pf-stats small { display: block; font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); }
-.pf-stats b { display: block; margin-top: 4px; font-size: 20px; font-weight: 800; letter-spacing: -.02em; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.pf-h { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.pf-h h3 { font-size: 16px; font-weight: 800; }
-.tbl { display: grid; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
-.tr { display: grid; grid-template-columns: 110px minmax(0, 1.3fr) minmax(0, 1fr) auto; gap: 14px; align-items: center; padding: 13px 18px; background: var(--bg); font-size: 14px; }
-.tr + .tr { border-top: 1px solid var(--line); }
-.tr.th { background: var(--surface-2); font-family: var(--f-mono); font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); padding-block: 10px; }
-.tr code { font-family: var(--f-mono); font-size: 13.5px; color: var(--accent); }
-.tr span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
-.tr .st { display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; font-weight: 600; color: var(--ok); }
-.tr .st::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
-.tbl-empty { padding: 30px 18px; text-align: center; color: var(--muted); font-size: 14px; background: var(--bg); }
-.pf-note { font-size: 13px; color: var(--faint); }
-.pf-out { padding: clamp(26px, 4vw, 44px); display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 36px; align-items: center; }
-.pf-out h3 { font-size: 22px; font-weight: 800; letter-spacing: -.02em; margin-bottom: 10px; }
-.pf-out p { color: var(--muted); }
-.pf-out .btn { margin-top: 22px; }
-.warn { margin-top: 14px; font-size: 13px; color: var(--gold); padding: 10px 12px; border: 1px dashed color-mix(in srgb, var(--gold) 50%, var(--line-2)); border-radius: 10px; }
-.warn code { font-family: var(--f-mono); }
-.perks { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
-.perks li { display: flex; gap: 14px; align-items: flex-start; padding: 14px 18px; background: var(--bg); font-size: 14.5px; }
-.perks li + li { border-top: 1px solid var(--line); }
-.perks svg { color: var(--accent); margin-top: 2px; }
-.perks b { display: block; font-size: 14.5px; }
-.perks span { color: var(--muted); font-size: 13.5px; }
-
-/* процесс */
-.flow { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-2); }
-.flow li { padding: 22px 24px 4px 0; position: relative; display: grid; gap: 8px; align-content: start; }
-.flow li + li { padding-left: 24px; border-left: 1px solid var(--line); }
-.flow li::before { content: ""; position: absolute; top: -4px; left: 0; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); }
-.flow li + li::before { left: 24px; }
-.flow small { font-family: var(--f-mono); font-size: 12px; color: var(--accent); letter-spacing: .1em; }
-.flow h3 { font-size: 17px; font-weight: 800; letter-spacing: -.01em; }
-.flow p { color: var(--muted); font-size: 14px; }
-
-/* администрации */
-.admin { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 20px; }
-.a-card { padding: clamp(24px, 3.4vw, 36px); display: grid; gap: 18px; align-content: start; }
-.a-card h3 { font-size: 22px; font-weight: 800; letter-spacing: -.02em; }
-.a-card p { color: var(--muted); font-size: 15px; }
-.a-card p b { color: var(--fg); }
-.contact { display: flex; align-items: center; gap: 14px; background: var(--bg); border: 1px solid var(--line-2); border-radius: 12px; padding: 10px 10px 10px 16px; min-width: 0; }
-.contact small { font-family: var(--f-mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--faint); flex: none; }
-.contact span { font-family: var(--f-mono); font-size: 16px; flex: 1; min-width: 0; overflow-wrap: anywhere; user-select: all; }
-.reward { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 12px; border: 1px dashed color-mix(in srgb, var(--gold) 45%, var(--line-2)); font-size: 14px; color: var(--muted); }
-.reward svg { color: var(--gold); margin-top: 1px; }
-.a-steps { display: grid; border: 1px solid var(--line-2); border-radius: 18px; overflow: hidden; background: var(--surface); counter-reset: as; }
-.a-step { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 16px; padding: 22px 24px; align-items: start; }
-.a-step + .a-step { border-top: 1px solid var(--line); }
-.a-step::before { counter-increment: as; content: "0" counter(as); font-family: var(--f-mono); font-size: 13px; color: var(--accent); padding-top: 3px; }
-.a-step h4 { margin: 0 0 4px; font-size: 16px; font-weight: 800; }
-.a-step p { color: var(--muted); font-size: 14px; }
-.a-step p b { color: var(--fg); }
-.safe-row { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 10px; }
-.safe-row span { display: inline-flex; align-items: center; gap: 9px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 13.5px; font-weight: 600; color: var(--muted); }
-.safe-row svg { color: var(--ok); width: 17px; height: 17px; }
-
-/* безопасность */
-.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border: 1px solid var(--line-2); border-radius: 18px; overflow: hidden; background: var(--surface); }
-.tile { padding: 26px 24px; display: grid; gap: 12px; align-content: start; min-width: 0; }
-.tile + .tile { border-left: 1px solid var(--line); }
-.tile .ico { color: var(--ok); }
-.tile .ico svg { width: 24px; height: 24px; }
-.tile h3 { font-size: 16px; font-weight: 800; letter-spacing: -.01em; }
-.tile p { color: var(--muted); font-size: 14px; }
-.tip { margin-top: 18px; display: flex; gap: 12px; align-items: flex-start; padding: 16px 18px; border-radius: 12px; border: 1px solid var(--line-2); background: var(--surface); font-size: 14.5px; color: var(--muted); }
-.tip svg { color: var(--gold); margin-top: 2px; }
-
-.faq { max-width: 820px; border-top: 1px solid var(--line-2); }
-details { border-bottom: 1px solid var(--line); }
-summary { cursor: pointer; padding: 20px 0; font-weight: 700; font-size: 16.5px; list-style: none; display: flex; justify-content: space-between; gap: 14px; align-items: center; }
-summary::-webkit-details-marker { display: none; }
-summary::after { content: ""; flex: none; width: 10px; height: 10px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted); transform: rotate(45deg); transition: transform .2s; margin-right: 4px; }
-details[open] summary::after { transform: rotate(-135deg); }
-details p { color: var(--muted); font-size: 15px; padding-bottom: 20px; max-width: 64ch; }
-
-footer { margin-top: clamp(72px, 9vw, 120px); padding-block: 56px max(40px, env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); color: var(--muted); font-size: 13.5px; display: grid; gap: 36px; }
-.f-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) repeat(2, minmax(0, 1fr)); gap: 32px; }
-.f-grid h4 { margin: 0 0 12px; font-family: var(--f-mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg); font-weight: 500; }
-.f-grid p { max-width: 42ch; }
-.f-grid a { display: block; text-decoration: none; color: var(--muted); font-size: 14px; padding: 4px 0; }
-.f-grid a:hover { color: var(--fg); }
-.f-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 12px; font-family: var(--f-display); font-weight: 600; color: var(--fg); font-size: 15px; }
-.f-brand img { width: 28px; height: 28px; border-radius: 8px; }
-.f-bottom { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 22px; border-top: 1px solid var(--line); font-size: 13px; }
-
-@media (max-width: 960px) {
-  .hero, .admin, .pf, .pf-out { grid-template-columns: minmax(0, 1fr); }
-  .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 8px; }
-  .flow li:nth-child(3) { padding-left: 0; border-left: 0; } .flow li:nth-child(3)::before { left: 0; }
-  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .tile:nth-child(3) { border-left: 0; } .tile:nth-child(n+3) { border-top: 1px solid var(--line); }
-  .f-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .f-grid > div:first-child { grid-column: 1 / -1; }
-  .nav { display: none; } .auth-chip { margin-left: auto; }
+/* бейдж */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--f-mono);
+  font-size: 11px;
+  letter-spacing: .14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  padding: 7px 14px;
+  border: 1px solid color-mix(in srgb, var(--gold) 40%, var(--line-2));
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--gold) 8%, transparent);
+  margin-bottom: 26px;
 }
-@media (max-width: 600px) {
-  .top-in { gap: 12px; } .logo { font-size: 13.5px; } .logo img { width: 28px; height: 28px; } .who b, .who em { display: none; } .who { padding: 3px; }
-  .spec { grid-template-columns: minmax(0, 1fr); } .spec div:nth-child(odd) { border-right: 0; padding-right: 0; } .spec div:nth-child(even) { padding-left: 0; }
-  .flow { grid-template-columns: minmax(0, 1fr); } .flow li + li { padding-left: 0; border-left: 0; } .flow li + li::before, .flow li:nth-child(3)::before { left: 0; }
-  .tiles { grid-template-columns: minmax(0, 1fr); } .tile + .tile { border-left: 0; border-top: 1px solid var(--line); }
-  .pf-stats { grid-template-columns: minmax(0, 1fr); } .pf-stats div + div { border-left: 0; border-top: 1px solid var(--line); }
-  .tr { grid-template-columns: minmax(0, 1fr) auto; row-gap: 4px; } .tr.th { display: none; } .tr span { grid-column: 1 / -1; order: 3; }
-  .ipbox { grid-template-columns: 48px minmax(0, 1fr); } .iprefresh { grid-column: 1 / -1; }
-  .ticket dl { grid-template-columns: minmax(0, 1fr); }
-  .chips { grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); } .chip.live { grid-column: span 2; }
-  .contact { flex-wrap: wrap; } .contact span { flex-basis: 100%; order: 3; }
-  .f-grid { grid-template-columns: minmax(0, 1fr); } .cta .btn { flex: 1; }
+.badge .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--gold);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 22%, transparent);
+  animation: pulse 2s ease-in-out infinite;
+  flex: none;
 }
+@keyframes pulse {
+  50% { box-shadow: 0 0 0 6px color-mix(in srgb, var(--gold) 6%, transparent); }
+}
+
+h1 {
+  font-family: var(--f-display);
+  font-weight: 600;
+  font-size: clamp(28px, 6vw, 42px);
+  line-height: 1.1;
+  letter-spacing: -.03em;
+  margin: 0 0 20px;
+}
+h1 em {
+  font-style: normal;
+  background: linear-gradient(100deg, var(--accent), #c084fc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: clamp(15px, 1.8vw, 17px);
+  max-width: 46ch;
+  margin: 0 auto 8px;
+}
+
+/* карточка со статусом */
+.status {
+  margin-top: 40px;
+  border: 1px solid var(--line-2);
+  border-radius: 16px;
+  background: linear-gradient(180deg, var(--surface), var(--bg-2));
+  padding: 24px;
+  display: grid;
+  gap: 16px;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+.status::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 60%, transparent), transparent);
+}
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  font-size: 14.5px;
+}
+.status-row + .status-row {
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+.status-row span {
+  color: var(--muted);
+}
+.status-row b {
+  font-weight: 700;
+  text-align: right;
+}
+.status-row b.mono {
+  font-family: var(--f-mono);
+  font-weight: 500;
+  font-size: 13.5px;
+}
+.status-row .off {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+}
+.status-row .off::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+/* прогресс */
+.progress {
+  margin-top: 32px;
+  display: grid;
+  gap: 10px;
+}
+.progress-bar {
+  height: 5px;
+  border-radius: 99px;
+  background: var(--line);
+  overflow: hidden;
+}
+.progress-bar i {
+  display: block;
+  height: 100%;
+  width: 68%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--accent), #c084fc);
+  position: relative;
+  overflow: hidden;
+}
+.progress-bar i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.35), transparent);
+  animation: shimmer 1.8s ease-in-out infinite;
+}
+@keyframes shimmer {
+  from { transform: translateX(-100%); }
+  to   { transform: translateX(100%); }
+}
+.progress-meta {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--f-mono);
+  font-size: 12px;
+  color: var(--faint);
+}
+
+/* кнопка связи */
+.contact {
+  margin-top: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14.5px;
+  padding: 13px 22px;
+  border-radius: 10px;
+  background: var(--blue);
+  color: #fff;
+  border: 1px solid transparent;
+  transition: background .2s, transform .15s;
+  box-shadow: 0 1px 0 rgba(255,255,255,.2) inset, 0 12px 28px -14px var(--blue);
+}
+.contact:hover { background: #6672f4; }
+.contact:active { transform: translateY(1px); }
+.contact svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+/* футер */
+.footer {
+  margin-top: 56px;
+  font-size: 12.5px;
+  color: var(--faint);
+  display: grid;
+  gap: 4px;
+}
+.footer code {
+  font-family: var(--f-mono);
+  color: var(--muted);
+}
+
 @media (prefers-reduced-motion: reduce) {
-  html { scroll-behavior: auto; }
-  .radar::before, .orb .ring, .orb .core, .dot { animation: none; }
-  .btn, .chip, .bar i { transition: none; }
-  .card[data-state="done"] .tick circle, .card[data-state="done"] .tick path { animation: none; stroke-dashoffset: 0; }
-  .card[data-state="done"] .ticket { animation: none; }
+  .badge .dot, .progress-bar i::after { animation: none; }
 }
 </style>
 </head>
 <body>
 
+<main class="wrap">
+  <a class="logo" href="#">
+    <img src="data:image/png;base64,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" alt="" width="32" height="32">
+    <span>Arizona RP<span class="sep"> | </span>Vegas<i>+</i></span>
+  </a>
 
-<header class="top">
-  <div class="top-in">
-    <a class="logo" href="#top"><img src="data:image/png;base64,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" alt="" width="32" height="32"><span>Arizona RP<span class="sep"> | </span>Vegas<i>+</i></span></a>
-    <nav class="nav" aria-label="Разделы">
-      <a href="#apply">Заявка</a>
-      <a href="#profile">Профиль</a>
-      <a href="#how">Процесс</a>
-      <a href="#admins">Администрации</a>
-      <a href="#safety">Безопасность</a>
-      <a href="#faq">Вопросы</a>
-    </nav>
-    <div class="auth-chip" id="auth-chip" hidden>
-      <button class="btn dc mini" type="button" id="login-top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.3 5.4A17 17 0 0 0 15.2 4l-.5 1a15.6 15.6 0 0 0-5.4 0l-.5-1a17 17 0 0 0-4.1 1.4C2 9.3 1.3 13.1 1.7 16.9a17 17 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12.2 12.2 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17 17 0 0 0 5.2-2.6c.5-4.4-.8-8.2-3.5-11.5zM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>Войти</button>
-      <a class="who" id="who" href="#profile" hidden><span class="ava" id="who-ava"></span><b id="who-name"></b><em>профиль</em></a>
+  <div class="badge"><span class="dot"></span>Сервис отключён</div>
+
+  <h1>Ведутся <em>технические работы</em></h1>
+
+  <p class="lead">
+    Мы обновляем сервис и скоро вернёмся. Приём заявок временно приостановлен — все данные сохранены, ничего не потеряется.
+  </p>
+
+  <div class="status">
+    <div class="status-row">
+      <span>Статус</span>
+      <b class="off">Недоступен</b>
+    </div>
+    <div class="status-row">
+      <span>Приём заявок</span>
+      <b>Приостановлен</b>
+    </div>
+    <div class="status-row">
+      <span>Основной сервер</span>
+      <b class="mono">Red-Rock</b>
     </div>
   </div>
-</header>
 
-<div class="wrap" id="top">
-  <main>
-    <div class="hero">
-      <div class="intro">
-        <span class="eyebrow"><span class="dot"></span>Сервис недавно запущен</span>
-        <h1>Заявка на снятие <em>ракбота</em> с аккаунта</h1>
-        <p class="lead">Укажите ник и сервер, проверьте свой IP и отправьте заявку. Она сразу попадёт администрации Arizona Games, а у вас будет профиль с историей обращений.</p>
-        <div class="cta">
-          <a class="btn primary lg" href="#apply">Подать заявку</a>
-          <button class="btn dc lg" type="button" id="login-hero" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.3 5.4A17 17 0 0 0 15.2 4l-.5 1a15.6 15.6 0 0 0-5.4 0l-.5-1a17 17 0 0 0-4.1 1.4C2 9.3 1.3 13.1 1.7 16.9a17 17 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12.2 12.2 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17 17 0 0 0 5.2-2.6c.5-4.4-.8-8.2-3.5-11.5zM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>Войти через Discord</button>
-          <a class="btn lg" href="#profile" id="to-profile" hidden>Мой профиль</a>
-        </div>
-
-        <dl class="spec">
-          <div><dt>Основной сервер</dt><dd>Red-Rock</dd></div>
-          <div><dt>Серверов в списке</dt><dd>36</dd></div>
-          <div><dt>Заявки уходят</dt><dd>В закрытый канал</dd></div>
-          <div><dt>Профиль игрока</dt><dd>Через Discord</dd></div>
-        </dl>
-
-        <div class="note-box" role="note">
-          <p>Основной сервер сервиса — <strong>Red-Rock</strong>. Заявки с других серверов отправить можно, но это займет больше времени чем обычно.</p>
-          <p>Сайт передаёт заявку администрации Arizona Games. Рак-Бота на аккаунте снимает администрация, а не сайт.</p>
-        </div>
-      </div>
-
-      <div class="card" id="apply" data-state="form">
-        <div class="card-in">
-          <!-- форма -->
-          <div class="view v-form">
-            <div class="c-head"><h2>Новая заявка</h2><span class="c-badge">Red-Rock · основной</span></div>
-            <p class="c-sub">Ник, сервер, IP. Остальное мы сделаем сами.</p>
-            <div class="rail" id="rail" aria-hidden="true"><div></div><div></div><div></div></div>
-
-            <form id="form" novalidate>
-              <div class="sec" id="sec-auth" hidden>
-                <div class="lb"><span>Профиль Discord</span><small class="ok-mark">выполнен вход</small></div>
-                <div class="acc-out" id="auth-out">
-                  <p>Войдите через Discord: заявка привяжется к вашему профилю, а администрация сможет вам ответить. Пароль и сообщения нам недоступны.</p>
-                  <button class="btn dc" type="button" id="login-btn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.3 5.4A17 17 0 0 0 15.2 4l-.5 1a15.6 15.6 0 0 0-5.4 0l-.5-1a17 17 0 0 0-4.1 1.4C2 9.3 1.3 13.1 1.7 16.9a17 17 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12.2 12.2 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17 17 0 0 0 5.2-2.6c.5-4.4-.8-8.2-3.5-11.5zM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>Войти через Discord</button>
-                  <p class="warn" id="warn-2" hidden>Вход через Discord пока не подключён: владельцу сайта нужно указать Client ID в строке <code>DISCORD_CLIENT_ID</code>. Заявку можно отправить и без входа.</p>
-                </div>
-                <div class="acc-in" id="auth-in" hidden>
-                  <span class="ava mid" id="auth-ava"></span>
-                  <div class="meta"><strong id="auth-name"></strong><small id="auth-meta"></small></div>
-                  <button class="linkbtn" type="button" id="logout-btn">Выйти</button>
-                </div>
-              </div>
-
-              <div class="sec" id="sec-nick">
-                <label class="lb" for="f-nick"><span>Ник в игре</span><small class="ok-mark">готово</small></label>
-                <div class="field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>
-                <input class="inp" id="f-nick" name="nick" type="text" maxlength="24" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Name_Surname"></div>
-                <span class="msg" id="nick-msg">Ник: 3–24 символа, латиница, цифры, _ . - [ ]</span>
-              </div>
-
-              <div class="sec" id="sec-srv">
-                <label class="lb" for="srv-q"><span>Сервер</span><small id="srv-count">36 серверов</small></label>
-                <div class="picker">
-                  <div class="picker-q">
-                    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
-                    <input id="srv-q" type="text" autocomplete="off" placeholder="Найти сервер: номер или название">
-                  </div>
-                  <div class="picker-list" id="srv-list" role="radiogroup" aria-label="Сервер"></div>
-                </div>
-              </div>
-
-              <div class="sec" id="sec-ip">
-                <span class="lb"><span>Ваш IP</span><small class="ok-mark">готово</small></span>
-                <div class="ipbox" id="ipbox" data-ip="scan">
-                  <div class="radar" aria-hidden="true"></div>
-                  <div>
-                    <div class="ipval" id="ipval" aria-live="polite">Определяем…</div>
-                    <div class="ipnote" id="ipnote">Это займёт пару секунд</div>
-                  </div>
-                  <button class="iprefresh" type="button" id="ip-again">Обновить</button>
-                </div>
-                <div class="manual">
-                  <input class="inp plain" id="f-ip" name="ip" type="text" autocomplete="off" spellcheck="false" placeholder="Введите IP вручную, например 203.0.113.42" aria-label="IP вручную">
-                  <span class="msg" id="ip-msg">Это не похоже на IP-адрес. Проверьте и введите снова.</span>
-                </div>
-              </div>
-
-              <div class="sec" id="sec-note">
-                <label class="lb" for="f-note"><span>Комментарий</span><small>необязательно</small></label>
-                <div class="note"><textarea id="f-note" name="note" maxlength="300" placeholder="Когда появилась метка, что случилось"></textarea><small class="cnt" id="note-cnt">0 / 300</small></div>
-              </div>
-
-              <div class="foot">
-                <label class="chk"><input id="f-consent" name="consent" type="checkbox"><span>Согласен передать ник, сервер, IP-адрес и данные профиля Discord администрации Arizona Games для рассмотрения заявки.</span></label>
-                <div class="hp" aria-hidden="true"><label for="f-site">Сайт</label><input id="f-site" name="site" type="text" tabindex="-1" autocomplete="off"></div>
-                <div class="demo" id="demo"><span>◆</span>Демо-режим: заявка никуда не отправляется</div>
-                <button class="btn primary submit" id="submit" type="submit" disabled>Отправить заявку</button>
-              </div>
-            </form>
-          </div>
-
-          <!-- отправка -->
-          <div class="view v-sending" aria-live="polite">
-            <div class="orb" aria-hidden="true"><div class="ring"></div><div class="ring r2"></div><div class="core"></div></div>
-            <h2>Отправляем заявку</h2>
-            <div class="bar" id="bar"><i></i></div>
-            <ul class="steplist" id="steps">
-              <li>Проверяем данные</li>
-              <li>Формируем заявку</li>
-              <li>Передаём администрации</li>
-            </ul>
-          </div>
-
-          <!-- билет -->
-          <div class="view v-done" aria-live="polite">
-            <svg class="tick" viewBox="0 0 104 104" aria-hidden="true"><circle cx="52" cy="52" r="48"/><path d="M32 54 L46 68 L73 38"/></svg>
-            <h2>Заявка отправлена</h2>
-            <p class="c-sub">Заявка передана администрации Arizona Games. Сохраните номер: по нему можно уточнить статус.</p>
-            <div class="ticket">
-              <div class="t-head"><small>Заявка на снятие ракбота</small><span class="t-id" id="t-id">—</span></div>
-              <dl>
-                <div><dt>Ник-нейм</dt><dd id="t-nick">—</dd></div>
-                <div><dt>Сервер</dt><dd id="t-srv">—</dd></div>
-                <div><dt>IP-адрес</dt><dd class="mono" id="t-ip">—</dd></div>
-                <div><dt>Подана</dt><dd id="t-time">—</dd></div>
-              </dl>
-              <div class="t-foot"><span id="t-note"></span><button class="copy" type="button" id="copy-id">Копировать номер</button></div>
-            </div>
-            <p class="fine">Рак-Бота снимает администрация. Сайт отправил заявку, но не знает, когда её рассмотрят.</p>
-            <button class="btn again" type="button" id="again">Подать ещё одну заявку</button>
-          </div>
-
-          <!-- ошибка -->
-          <div class="view v-error" aria-live="polite">
-            <div class="errmark" aria-hidden="true">!</div>
-            <h2>Заявка не ушла</h2>
-            <p class="c-sub" id="err-text">Не удалось связаться с сервером. Повторите чуть позже.</p>
-            <button class="btn primary" type="button" id="retry">Вернуться к форме</button>
-          </div>
-        </div>
-      </div>
+  <div class="progress">
+    <div class="progress-bar"><i></i></div>
+    <div class="progress-meta">
+      <span>Обновление</span>
+      <span>~ 68%</span>
     </div>
+  </div>
 
-    <section id="profile" hidden>
-      <div class="sec-head">
-        <span class="eyebrow">Личный кабинет</span>
-        <h2>Профиль игрока</h2>
-        <p>Авторизуйтесь через Discord на этом сайте. Профиль хранит ваш ник и историю заявок, а новая заявка заполняется быстрее.</p>
-      </div>
+  <a class="contact" href="https://discord.gg/arizona" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.3 5.4A17 17 0 0 0 15.2 4l-.5 1a15.6 15.6 0 0 0-5.4 0l-.5-1a17 17 0 0 0-4.1 1.4C2 9.3 1.3 13.1 1.7 16.9a17 17 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12.2 12.2 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17 17 0 0 0 5.2-2.6c.5-4.4-.8-8.2-3.5-11.5zM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>
+    Следить за обновлениями в Discord
+  </a>
 
-      <div class="panel pf-out" id="pf-out">
-        <div>
-          <h3>Войдите, чтобы открыть профиль</h3>
-          <p>Вход занимает пару секунд. Мы получаем только ваше имя и ID в Discord. Пароль и сообщения нам недоступны.</p>
-          <button class="btn dc lg" type="button" id="pf-login"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.3 5.4A17 17 0 0 0 15.2 4l-.5 1a15.6 15.6 0 0 0-5.4 0l-.5-1a17 17 0 0 0-4.1 1.4C2 9.3 1.3 13.1 1.7 16.9a17 17 0 0 0 5.2 2.6l1.1-1.8a11 11 0 0 1-1.7-.8l.4-.3a12.2 12.2 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17 17 0 0 0 5.2-2.6c.5-4.4-.8-8.2-3.5-11.5zM8.7 14.6c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg>Войти через Discord</button>
-          <p class="warn" id="warn-1" hidden>Вход через Discord пока не подключён: владельцу сайта нужно указать Client ID в строке <code>DISCORD_CLIENT_ID</code>. Заявку можно отправить и без входа.</p>
-        </div>
-        <ul class="perks">
-          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><div><b>История заявок</b><span>Все номера и серверы в одном месте.</span></div></li>
-          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><div><b>Сохранённый ник</b><span>Форма заполняется сама.</span></div></li>
-          <li><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg><div><b>Ответ в Discord</b><span>Администрация знает, кому отвечать.</span></div></li>
-        </ul>
-      </div>
-
-      <div class="pf" id="pf-in" hidden>
-        <aside class="panel pf-id">
-          <div class="pf-top"><span class="ava big" id="pf-ava"></span><div><h3 id="pf-name"></h3><p id="pf-handle"></p></div></div>
-          <dl class="pf-kv">
-            <div><dt>Вход</dt><dd>Discord</dd></div>
-            <div><dt>Discord ID</dt><dd class="mono" id="pf-id-v"></dd></div>
-            <div><dt>Аккаунту</dt><dd id="pf-age"></dd></div>
-            <div><dt>Сохранённый ник</dt><dd id="pf-nick">—</dd></div>
-          </dl>
-          <div class="pf-act">
-            <a class="btn primary" href="#apply">Новая заявка</a>
-            <button class="btn" type="button" id="pf-logout">Выйти из профиля</button>
-          </div>
-        </aside>
-        <div class="panel pf-main">
-          <div class="pf-stats">
-            <div><small>Заявок</small><b id="pf-count">0</b></div>
-            <div><small>Последняя</small><b id="pf-last">—</b></div>
-            <div><small>Сервер</small><b id="pf-srv">—</b></div>
-          </div>
-          <div>
-            <div class="pf-h"><h3>История заявок</h3><button class="linkbtn" type="button" id="pf-clear">Очистить</button></div>
-            <div class="tbl" id="pf-tbl" style="margin-top:12px"></div>
-            <p class="pf-note" style="margin-top:12px">История хранится на этом устройстве. Решение по заявке администрация сообщает в Discord.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="how">
-      <div class="sec-head"><span class="eyebrow">Процесс</span><h2>Как проходит рассмотрение</h2><p>Четыре шага от входа до решения администрации.</p></div>
-      <ol class="flow">
-        <li><small>01</small><h3>Профиль через Discord</h3><p>Авторизуетесь на сайте через Discord. У вас появляется профиль с историей заявок и сохранённым ником.</p></li>
-        <li><small>02</small><h3>Заявка</h3><p>Ник, сервер и IP. По желанию добавляете комментарий.</p></li>
-        <li><small>03</small><h3>Передача администрации</h3><p>Карточка заявки приходит в закрытый канал Discord.</p></li>
-        <li><small>04</small><h3>Решение</h3><p>Администратор проверяет аккаунт и отвечает по номеру заявки.</p></li>
-      </ol>
-    </section>
-
-    <section id="admins">
-      <div class="sec-head">
-        <span class="eyebrow">Информация для администрации</span>
-        <h2>Вы администратор 4 lvl и выше?</h2>
-        <p>Помогите игрокам и работайте с заявками прямо в Discord. Ничего устанавливать не нужно.</p>
-      </div>
-      <div class="admin">
-        <div class="panel a-card">
-          <h3>Свяжитесь с разработчиком</h3>
-          <p>Сейчас сервис поддерживает сервер <b>Red-Rock</b>. Если вы администратор <b>4 lvl и выше</b>, напишите разработчику в Discord.</p>
-          <div class="contact"><small>Discord</small><span id="dsname">m.vegas</span><button class="copy" type="button" id="copy-ds">Копировать</button></div>
-          <div class="reward">
-            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.3 6.8 19.1l1-5.8L3.5 9.2l5.9-.9z"/></svg>
-            <span>В дальнейшем будет реализована система вознаграждений для администрации, которая помогает игрокам в нашем сервисе.</span>
-          </div>
-        </div>
-        <div class="a-steps">
-          <div class="a-step"><div><h4>Напишите в Discord</h4><p>Свяжитесь с разработчиком <b>m.vegas</b> и сообщите свой уровень администратора.</p></div></div>
-          <div class="a-step"><div><h4>Получите доступ к каналу</h4><p>Вас добавят в Discord-канал и выдадут доступ. Больше ничего не требуется.</p></div></div>
-          <div class="a-step"><div><h4>Работайте с заявками</h4><p>Все заявки приходят в этот канал. Информацию об игроке вы видите там же и работаете с ней прямо в Discord.</p></div></div>
-        </div>
-        <div class="safe-row">
-          <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg>Ничего скачивать не нужно</span>
-          <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg>Ничего устанавливать не нужно</span>
-          <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg>Работа только в Discord-канале</span>
-          <span><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.6v5.6c0 4.6-3 8-7 9.8-4-1.8-7-5.2-7-9.8V5.6z"/></svg>Мы за безопасность</span>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety">
-      <div class="sec-head">
-        <span class="eyebrow">Для игроков</span>
-        <h2>Ваши данные в безопасности</h2>
-        <p>Мы просим только то, что нужно для заявки, и ничего лишнего.</p>
-      </div>
-      <div class="tiles">
-        <div class="tile"><div class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="3"/><path d="M8 10h8M8 14h5"/></svg></div><h3>Только нужное</h3><p>Ник, сервер, IP и профиль Discord (имя и ID). Пароли, почту и платёжные данные мы не просим.</p></div>
-        <div class="tile"><div class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 018 0v3"/></svg></div><h3>Закрытый канал</h3><p>Заявка попадает в закрытый Discord-канал, доступ в который выдаётся только администраторам.</p></div>
-        <div class="tile"><div class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 2.6v5.6c0 4.6-3 8-7 9.8-4-1.8-7-5.2-7-9.8V5.6z"/><path d="M9 12l2.2 2.2L15 10"/></svg></div><h3>Защищённая передача</h3><p>Данные отправляются по зашифрованному соединению HTTPS.</p></div>
-        <div class="tile"><div class="ico"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4.5 4.5L19 7"/></svg></div><h3>Только с вашего согласия</h3><p>Без галочки согласия заявка не отправится. Вы всегда видите, что именно уйдёт.</p></div>
-      </div>
-      <div class="tip"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v5M12 16.5v.01"/><circle cx="12" cy="12" r="9"/></svg><span>Никому не сообщайте пароль от игрового аккаунта. Для заявки он не нужен, а этот сайт никогда его не спросит.</span></div>
-    </section>
-
-    <section id="faq">
-      <div class="sec-head"><span class="eyebrow">Вопросы</span><h2>Коротко о главном</h2></div>
-      <div class="faq">
-        <details><summary>Сайт сам снимает ракбота?</summary><p>Нет. Сайт принимает заявку и передаёт её администрации Arizona Games. Рак-Бота на аккаунте снимает администрация: у сайта нет доступа к серверу.</p></details>
-        <details><summary>Что значит «Red-Rock — основной»?</summary><p>Сервис недавно запущен, и именно на Red-Rock он работает в первую очередь. Заявки с других серверов тоже можно отправлять, но снятие рак-бота может занять больше времени.</p></details>
-        <details><summary>Зачем входить через Discord?</summary><p>Вход создаёт ваш профиль на сайте: там хранятся ник и история заявок, а администрация видит, кому отвечать. Сайт получает только имя и ID, пароль и сообщения ему недоступны.</p></details>
-        <details><summary>Какие данные отправляются?</summary><p>Ник-нейм, сервер, IP-адрес и профиль Discord (имя и ID). Комментарий отправляется, только если вы его написали. Отправка происходит после вашего согласия в форме.</p></details>
-        <details><summary>Что делать, если IP определился неверно?</summary><p>Нажмите «Обновить». Если адрес по-прежнему неверный, введите IP вручную. Администрация увидит, что адрес указан вручную.</p></details>
-        <details><summary>Как узнать, что заявка дошла?</summary><p>После отправки появится билет с номером заявки, он же сохранится в истории профиля. Если вместо него появилась ошибка, заявка не ушла: повторите отправку.</p></details>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="f-grid">
-      <div><div class="f-brand"><img src="data:image/png;base64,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" alt="" width="28" height="28">Arizona RP | Vegas+</div><p>Сервис заявок на снятие ракбота. Заявки передаются администрации Arizona Games через закрытый канал Discord.</p></div>
-      <div><h4>Разделы</h4><a href="#apply">Подать заявку</a><a href="#profile">Профиль игрока</a><a href="#how">Как это работает</a><a href="#safety">Безопасность данных</a></div>
-      <div><h4>Администрации</h4><a href="#admins">Информация для администрации</a><a href="#faq">Вопросы и ответы</a></div>
-    </div>
-    <div class="f-bottom"><span>© <span id="year"></span> Arizona RP | Vegas+</span><span class="mono">Заявки на снятие ракбота</span></div>
-  </footer>
-</div>
-
-<script>
-(function () {
-  var _k = "vegasplus-arz";
-  var _w = "HhETEQBKQ1oXRBIRFQQBSQIcHUMUA0ROBR8UDQgOGANDREYaVUpOR11RUUFCXk1LGFlKQlk3KidGKRo0FEIbBgg1FSo2JzYuEUdCBEIZQlQPDAYBOgQDeyUYPjo8JAdFHB82SxQWAB0sMxIwED8bLARbNyIWGQcJMA==";
-  function endpoint() {
-    var s = atob(_w), o = "";
-    for (var i = 0; i < s.length; i++) o += String.fromCharCode(s.charCodeAt(i) ^ _k.charCodeAt(i % _k.length));
-    return o;
-  }
-  var ROLE_ID = "1574841495750713475";
-  // Вход через Discord. Вставьте сюда Client ID вашего приложения (discord.com/developers/applications).
-  // Пока поле пустое, вход скрыт и заявки отправляются без него.
-  var DISCORD_CLIENT_ID = "1566204714180288613";
-  var SUPPORTED = ["8"]; 
-  var MIN_SENDING_MS = 2600;
-  var COOLDOWN_MS = 60000;
-
-  var NAMES = ["Phoenix", "Tucson", "Scottdale", "Chandler", "Brainburg", "Saint Rose", "Mesa", "Red-Rock", "Yuma", "Surprise", "Prescott", "Glendale", "Kingman", "Winslow", "Payson", "Gilbert", "Show Low", "Casa-Grande", "Page", "Sun-City", "Queen-Creek", "Sedona", "Holiday", "Wednesday", "Yava", "Faraway", "Bumble Bee", "Christmas", "Mirage", "Love", "Drake", "Space", "Home"];
-  var SERVERS = NAMES.map(function (n, i) { return { id: String(i + 1), num: String(i + 1), name: n, mobile: false }; })
-    .concat([1, 2, 3].map(function (k) { return { id: "m" + k, num: "M" + k, name: "Mobile " + k, mobile: true }; }));
-  SERVERS.forEach(function (s) { s.live = SUPPORTED.indexOf(s.id) !== -1; });
-
-  function $(id) { return document.getElementById(id); }
-  function sleep(ms) { return new Promise(function (r) { setTimeout(r, ms); }); }
-  function hex(n) { var s = ""; while (s.length < n) s += Math.floor(Math.random() * 16).toString(16); return s.toUpperCase(); }
-  function cut(s, n) { s = String(s || "").trim(); return s.length > n ? s.slice(0, n - 1) + "…" : s; }
-  var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function isDemo() { return location.hash === "#demo"; }
-
-  var card = $("apply"), form = $("form");
-  function setState(s) { card.setAttribute("data-state", s); }
-  function label(s) { return s.mobile ? s.name : "#" + s.num + " " + s.name; }
-
-  
-  var list = $("srv-list"), q = $("srv-q"), chosen = null;
-  function mkChip(s) {
-    var b = document.createElement("button");
-    b.type = "button"; b.className = "chip" + (s.live ? " live" : "");
-    if (s.live) b.title = "Основной сервер сервиса";
-    b.setAttribute("role", "radio"); b.setAttribute("aria-checked", chosen && chosen.id === s.id ? "true" : "false");
-    b.setAttribute("data-id", s.id);
-    b.innerHTML = "<b></b><span></span>" + (s.live ? "<em>доступен</em>" : "");
-    b.firstChild.textContent = s.num; b.children[1].textContent = s.name;
-    b.addEventListener("click", function () { choose(s); });
-    return b;
-  }
-  function renderList(filter) {
-    var f = (filter || "").trim().toLowerCase();
-    var match = SERVERS.filter(function (s) {
-      return !f || s.name.toLowerCase().indexOf(f) !== -1 || s.num.toLowerCase().indexOf(f) === 0 || ("mobile".indexOf(f) === 0 && s.mobile);
-    });
-    list.innerHTML = "";
-    var rest = match;
-    if (!rest.length) { list.innerHTML = '<div class="empty">Ничего не найдено. Проверьте название.</div>'; return; }
-    [["Основные серверы", function (s) { return !s.mobile; }], ["Мобильные серверы", function (s) { return s.mobile; }]].forEach(function (g) {
-      var items = rest.filter(g[1]); if (!items.length) return;
-      var wrap = document.createElement("div");
-      wrap.innerHTML = '<div class="grp-t">' + g[0] + "</div>";
-      var chips = document.createElement("div"); chips.className = "chips";
-      items.forEach(function (s) { chips.appendChild(mkChip(s)); });
-      wrap.appendChild(chips); list.appendChild(wrap);
-    });
-  }
-  function choose(s) {
-    chosen = s;
-    Array.prototype.forEach.call(document.querySelectorAll("#sec-srv .chip"), function (c) {
-      c.setAttribute("aria-checked", c.getAttribute("data-id") === s.id ? "true" : "false");
-    });
-    refresh();
-  }
-  q.addEventListener("input", function () { renderList(q.value); });
-  renderList("");
-  $("srv-count").textContent = SERVERS.length + " серверов";
-
-  
-  var ipbox = $("ipbox"), ipval = $("ipval"), ipnote = $("ipnote"), ipInput = $("f-ip");
-  var ipState = { value: "", source: "" };
-  function ipOk(v) {
-    v = String(v || "").trim();
-    if (/^(\d{1,3})(\.\d{1,3}){3}$/.test(v)) return v.split(".").every(function (p) { return +p <= 255; });
-    return /^[0-9a-f:]+$/i.test(v) && v.indexOf(":") !== -1 && v.length >= 3 && v.length <= 45;
-  }
-  function fetchJson(url) {
-    var ctrl = typeof AbortController === "function" ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 6000);
-    return fetch(url, { signal: ctrl ? ctrl.signal : undefined, cache: "no-store" }).then(function (r) {
-      clearTimeout(timer); if (!r.ok) throw new Error("http " + r.status); return r.json();
-    }, function (e) { clearTimeout(timer); throw e; });
-  }
-  function detect() {
-    ipbox.setAttribute("data-ip", "scan");
-    ipval.textContent = "Определяем…"; ipnote.textContent = "Это займёт пару секунд";
-    $("ip-again").disabled = true;
-    ipState = { value: "", source: "" }; refresh();
-    var urls = ["https://api.ipify.org?format=json", "https://api64.ipify.org?format=json", "https://ipwho.is/"];
-    var i = 0;
-    function next() {
-      if (i >= urls.length) return Promise.resolve(null);
-      return fetchJson(urls[i++]).then(function (j) { return ipOk(j && j.ip) ? j.ip : next(); }, next);
-    }
-    return next().then(function (ip) {
-      $("ip-again").disabled = false;
-      var demoIp = false;
-      if (!ip && isDemo()) { ip = "203.0.113.42"; demoIp = true; }
-      if (ip) {
-        ipState = { value: ip, source: "auto" };
-        ipbox.setAttribute("data-ip", "found"); ipval.textContent = ip;
-        ipnote.textContent = demoIp ? "Пример для демо-режима" : "Определён автоматически";
-      } else {
-        ipbox.setAttribute("data-ip", "failed"); ipval.textContent = "Не определён";
-        ipnote.textContent = "Введите IP вручную ниже";
-      }
-      refresh();
-    });
-  }
-  $("ip-again").addEventListener("click", detect);
-  ipInput.addEventListener("input", function () {
-    var v = ipInput.value.trim();
-    if (ipOk(v)) { ipState = { value: v, source: "manual" }; ipval.textContent = v; ipnote.textContent = "Введён вручную"; $("ip-msg").classList.remove("show"); ipInput.classList.remove("bad"); }
-    else { ipState = { value: "", source: "" }; var bad = v.length > 0; $("ip-msg").classList.toggle("show", bad); ipInput.classList.toggle("bad", bad); }
-    refresh();
-  });
-
- 
-  var nickEl = $("f-nick"), consent = $("f-consent"), submit = $("submit");
-  var rail = $("rail").children;
-  function nickOk() { return /^[A-Za-z0-9_\[\]\.\-]{3,24}$/.test(nickEl.value.trim()); }
-  function srvOk() { return !!chosen; }
-
-  // ---------- профиль через Discord ----------
-  var user = null;
-  function authEnabled() { return true; }
-  function configured() { return !!DISCORD_CLIENT_ID || isDemo(); }
-  function authOk() { return !configured() || !!user; }
-  var DEMO_USER = { id: "284739201847561234", username: "malloy_vegas", global_name: "Malloy Vegas", avatar: null };
-  function avatarOf(u, size) {
-    if (u.avatar) return "https://cdn.discordapp.com/avatars/" + u.id + "/" + u.avatar + "." + (String(u.avatar).indexOf("a_") === 0 ? "gif" : "png") + "?size=" + (size || 128);
-    var i = 0; try { i = Number((BigInt(u.id) >> 22n) % 6n); } catch (e) {}
-    return "https://cdn.discordapp.com/embed/avatars/" + i + ".png";
-  }
-  function createdOf(u) { try { return Number((BigInt(u.id) >> 22n) + 1420070400000n); } catch (e) { return 0; } }
-  function dispName(u) { return u.global_name || u.username; }
-  function ageText(ms) {
-    if (!ms) return "—";
-    var d = Math.floor((Date.now() - ms) / 864e5), y = Math.floor(d / 365), m = Math.floor((d % 365) / 30);
-    if (y > 0) return y + " " + (y % 10 === 1 && y !== 11 ? "год" : (y % 10 >= 2 && y % 10 <= 4 && (y < 10 || y > 20) ? "года" : "лет")) + (m ? " " + m + " мес." : "");
-    if (m > 0) return m + " мес.";
-    return d + " дн.";
-  }
-  function fillAva(el, u) {
-    el.textContent = (dispName(u) || "?").charAt(0).toUpperCase();
-    if (isDemo() && u === DEMO_USER) return;
-    var im = document.createElement("img"); im.alt = ""; im.src = avatarOf(u, 128);
-    im.onerror = function () { im.remove(); }; el.appendChild(im);
-  }
-  function saveUser(u) { try { localStorage.setItem("av_user", JSON.stringify({ u: u, at: Date.now() })); } catch (e) {} }
-  function loadUser() { try { var j = JSON.parse(localStorage.getItem("av_user") || "null"); if (j && j.u && j.u.id && Date.now() - j.at < 7 * 864e5) return j.u; } catch (e) {} return null; }
-  function dropUser() { try { localStorage.removeItem("av_user"); } catch (e) {} }
-
-  function profGet() { if (!user) return {}; try { return JSON.parse(localStorage.getItem("av_prof_" + user.id) || "{}") || {}; } catch (e) { return {}; } }
-  function profSet(o) { if (!user) return; try { localStorage.setItem("av_prof_" + user.id, JSON.stringify(o)); } catch (e) {} }
-  function histGet() {
-    if (!user) return [];
-    if (isDemo() && user === DEMO_USER) {
-      var n = Date.now();
-      return [{ id: "AR-7F3A21", srv: "#8 Red-Rock", t: n - 3 * 864e5 }, { id: "AR-C04E9B", srv: "#8 Red-Rock", t: n - 11 * 864e5 }];
-    }
-    try { return JSON.parse(localStorage.getItem("av_hist_" + user.id) || "[]") || []; } catch (e) { return []; }
-  }
-  function histAdd(rec) {
-    if (!user) return;
-    var h = histGet(); h.unshift({ id: rec.id, srv: label(rec.server), t: rec.time }); h = h.slice(0, 20);
-    try { localStorage.setItem("av_hist_" + user.id, JSON.stringify(h)); } catch (e) {}
-    profSet({ nick: rec.nick, srv: rec.server.id }); renderProfile();
-  }
-  function applySaved() {
-    var p = profGet();
-    if (p.nick && !nickEl.value.trim()) nickEl.value = p.nick;
-    if (p.srv && !chosen) { var s = SERVERS.filter(function (x) { return x.id === p.srv; })[0]; if (s) choose(s); }
-    refresh();
-  }
-  function fmtDate(t) { return new Date(t).toLocaleString("ru-RU", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }); }
-  function cell(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; e.textContent = txt; return e; }
-  function renderProfile() {
-    var on = authEnabled();
-    $("profile").hidden = !on;
-    if (!on) return;
-    $("pf-out").hidden = !!user; $("pf-in").hidden = !user;
-    if (!user) return;
-    var h = histGet(), p = profGet();
-    $("pf-name").textContent = dispName(user); $("pf-handle").textContent = "@" + user.username;
-    $("pf-id-v").textContent = user.id; $("pf-age").textContent = ageText(createdOf(user));
-    $("pf-nick").textContent = p.nick || "—";
-    $("pf-count").textContent = String(h.length);
-    $("pf-last").textContent = h.length ? new Date(h[0].t).toLocaleDateString("ru-RU", { day: "numeric", month: "short" }) : "—";
-    $("pf-srv").textContent = h.length ? h[0].srv.replace(/^#\d+\s/, "") : "—";
-    fillAva($("pf-ava"), user);
-    var tbl = $("pf-tbl"); tbl.innerHTML = "";
-    if (!h.length) { var em = document.createElement("div"); em.className = "tbl-empty"; em.textContent = "Заявок пока нет. Первая появится здесь после отправки."; tbl.appendChild(em); return; }
-    var th = document.createElement("div"); th.className = "tr th";
-    ["Номер", "Сервер", "Дата", "Статус"].forEach(function (x) { th.appendChild(cell("span", "", x)); }); tbl.appendChild(th);
-    h.forEach(function (x) {
-      var r = document.createElement("div"); r.className = "tr";
-      r.appendChild(cell("code", "", x.id)); r.appendChild(cell("span", "", x.srv)); r.appendChild(cell("span", "", fmtDate(x.t))); r.appendChild(cell("span", "st", "Передана"));
-      tbl.appendChild(r);
-    });
-  }
-  function renderAuth() {
-    var on = authEnabled();
-    $("sec-auth").hidden = !on; $("auth-chip").hidden = !on;
-    $("login-hero").hidden = !on || !!user; $("to-profile").hidden = !on || !user;
-    renderProfile();
-    if (!on) return;
-    var u = user;
-    $("auth-out").hidden = !!u; $("auth-in").hidden = !u;
-    $("login-top").hidden = !!u; $("who").hidden = !u;
-    $("sec-auth").classList.toggle("done", !!u);
-    if (u) {
-      $("who-name").textContent = dispName(u); $("auth-name").textContent = dispName(u);
-      $("auth-meta").textContent = "@" + u.username + " · ID " + u.id;
-      fillAva($("who-ava"), u); fillAva($("auth-ava"), u);
-    }
-  }
-  function login() {
-    if (!configured()) { showWarn(true); return; }
-    if (isDemo()) { user = DEMO_USER; renderAuth(); applySaved(); return; }
-    var st = hex(24);
-    try { sessionStorage.setItem("av_state", st); } catch (e) {}
-    location.href = "https://discord.com/oauth2/authorize?client_id=" + encodeURIComponent(DISCORD_CLIENT_ID) +
-      "&response_type=token&scope=identify&prompt=none&redirect_uri=" + encodeURIComponent(location.origin + location.pathname) + "&state=" + st;
-  }
-  function showWarn(on) {
-    ["warn-1", "warn-2"].forEach(function (id) { var e = $(id); if (e) e.hidden = !on; });
-  }
-  function logout() { user = null; dropUser(); renderAuth(); refresh(); }
-  function handleReturn() {
-    var h = location.hash;
-    if (h.indexOf("access_token=") === -1) return Promise.resolve();
-    var p = {}; h.slice(1).split("&").forEach(function (kv) { var a = kv.split("="); p[a[0]] = decodeURIComponent(a[1] || ""); });
-    try { history.replaceState(null, "", location.pathname + location.search + "#profile"); } catch (e) {}
-    var want = ""; try { want = sessionStorage.getItem("av_state") || ""; sessionStorage.removeItem("av_state"); } catch (e) {}
-    if (!p.access_token || !want || p.state !== want) return Promise.resolve();
-    return fetch("https://discord.com/api/v10/users/@me", { headers: { Authorization: "Bearer " + p.access_token } })
-      .then(function (r) { if (!r.ok) throw new Error("auth " + r.status); return r.json(); })
-      .then(function (u) { if (u && u.id) { user = { id: u.id, username: u.username, global_name: u.global_name || null, avatar: u.avatar || null }; saveUser(user); } })
-      .catch(function () {});
-  }
-  ["login-top", "login-btn", "login-hero", "pf-login"].forEach(function (id) { $(id).addEventListener("click", login); });
-  ["logout-btn", "pf-logout"].forEach(function (id) { $(id).addEventListener("click", logout); });
-  $("pf-clear").addEventListener("click", function () { if (user) { try { localStorage.removeItem("av_hist_" + user.id); } catch (e) {} } renderProfile(); });
-  var noteEl = $("f-note");
-  noteEl.addEventListener("input", function () { $("note-cnt").textContent = noteEl.value.length + " / 300"; });
-
-  function refresh() {
-    var n = nickOk(), s = srvOk(), ip = ipOk(ipState.value), c = consent.checked;
-    $("sec-nick").classList.toggle("done", n);
-    $("sec-srv").classList.toggle("done", s);
-    $("sec-ip").classList.toggle("done", ip);
-    rail[0].classList.toggle("on", n); rail[1].classList.toggle("on", s); rail[2].classList.toggle("on", ip);
-    var v = nickEl.value.trim(), badNick = v.length > 0 && !n;
-    nickEl.classList.toggle("bad", badNick); $("nick-msg").classList.toggle("show", badNick);
-    var a = authOk();
-    submit.disabled = !(n && s && ip && c && a) || busy;
-    submit.textContent = a ? "Отправить заявку" : "Сначала войдите через Discord";
-  }
-  nickEl.addEventListener("input", refresh);
-  consent.addEventListener("change", refresh);
-
-
-  function buildPayload(rec) {
-    var unix = Math.floor(rec.time / 1000), u = rec.user, main = rec.server.live;
-    var nick = cut(rec.nick, 40);
-    var srvShort = rec.server.mobile ? rec.server.name : "#" + rec.server.num + " " + rec.server.name;
-    var srvTxt = (rec.server.mobile ? "📱 **" : "🌐 **") + srvShort + "**" + (main ? "\n🟢 основной сервис" : "\n🟡 вне основного");
-    var auto = rec.source !== "manual";
-    var E = "\u001b";
-    var desc = "### " + nick + "\nпросит снять ракбота с аккаунта\n```ansi\n" +
-      E + "[1;35m●" + E + "[0m Статус   " + E + "[1;33mОжидает рассмотрения" + E + "[0m\n" +
-      E + "[1;35m●" + E + "[0m Заявка   " + E + "[1;36m" + rec.id + E + "[0m\n" +
-      E + "[1;35m●" + E + "[0m Сервер   " + E + "[1;32m" + srvShort + E + "[0m\n```";
-    if (rec.note) desc += "\n**💬 Комментарий игрока**\n>>> " + cut(rec.note, 300).replace(/@/g, "@​");
-    var fields = [
-      { name: "👤 Игрок", value: "`" + nick + "`", inline: true },
-      { name: "🖥️ Сервер", value: srvTxt, inline: true }
-    ];
-    var created = u ? createdOf(u) : 0, fresh = false;
-    if (u) {
-      fresh = created && (rec.time - created) < 30 * 864e5;
-      fields.push({ name: "​", value: "​", inline: true });
-      fields.push({ name: "💬 Discord", value: "<@" + u.id + ">\n`" + u.id + "`", inline: true });
-      if (created) fields.push({ name: "📆 Аккаунт создан", value: "<t:" + Math.floor(created / 1000) + ":D>\n" + (fresh ? "🆕 **новый аккаунт**" : "<t:" + Math.floor(created / 1000) + ":R>"), inline: true });
-      fields.push({ name: "​", value: "​", inline: true });
-    }
-    fields.push({ name: "📡 IP-адрес", value: "```" + rec.ip + "```" + (auto ? "✅ определён автоматически" : "⚠️ введён вручную, не проверен"), inline: false });
-    fields.push({ name: "🕒 Подана", value: "<t:" + unix + ":F> · <t:" + unix + ":R>", inline: false });
-    var main_e = {
-      author: u ? { name: dispName(u) + " · @" + u.username, icon_url: avatarOf(u, 64), url: "https://discord.com/users/" + u.id } : { name: "Vegas+ · Центр заявок · Arizona Games" },
-      title: "🛡️  Заявка на снятие ракбота",
-      description: desc,
-      color: fresh ? 0xff7a7a : (main ? 0xff4f8b : 0xffc857),
-      fields: fields,
-      footer: { text: "Vegas+ | ARZ · заявка с сайта · " + rec.id },
-      timestamp: new Date(rec.time).toISOString()
-    };
-    if (u) main_e.thumbnail = { url: avatarOf(u, 128) };
-    var links = "[Проверить IP](https://ipwho.is/" + encodeURIComponent(rec.ip) + ")" + (u ? " · [Профиль Discord](https://discord.com/users/" + u.id + ")" : "");
-    var steps = "`1` Проверить аккаунт игрока на сервере\n`2` Снять ракбота, если нарушений нет\n`3` Ответить игроку" + (u ? ": <@" + u.id + ">" : "") + " и указать номер `" + rec.id + "`";
-    var check_e = {
-      title: "📋 Для администрации",
-      description: "**Порядок действий**\n" + steps + (fresh ? "\n\n⚠️ Discord-аккаунт создан меньше 30 дней назад. Проверьте внимательнее." : "") + "\n\n🔗 " + links,
-      color: 0x2b2640
-    };
-    return {
-      username: "Arizona RP | Vegas+",
-      content: "<@&" + ROLE_ID + ">  🔔 **Новая заявка** · `" + rec.id + "` · **" + nick + "** · " + srvShort + (fresh ? " · 🆕" : ""),
-      allowed_mentions: { parse: [], roles: [ROLE_ID] },
-      embeds: [main_e, check_e]
-    };
-  }
-  function post(rec) {
-    var ctrl = typeof AbortController === "function" ? new AbortController() : null;
-    var timer = setTimeout(function () { if (ctrl) ctrl.abort(); }, 15000);
-    return fetch(endpoint(), {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(buildPayload(rec)), signal: ctrl ? ctrl.signal : undefined
-    }).then(function (res) {
-      clearTimeout(timer);
-      if (!res.ok) { var e = new Error("http " + res.status); e.status = res.status; throw e; }
-      return true;
-    }, function (err) { clearTimeout(timer); throw err; });
-  }
-  function cooldownLeft() {
-    try { var t = parseInt(localStorage.getItem("av_last") || "0", 10); var l = COOLDOWN_MS - (Date.now() - t); return l > 0 ? l : 0; } catch (e) { return 0; }
-  }
-  function markSent() { try { localStorage.setItem("av_last", String(Date.now())); } catch (e) {} }
-
-  function confetti() {
-    var b = $("burst"); if (!b) return; b.innerHTML = "";
-    var colors = ["var(--accent)", "var(--gold)", "var(--ok)", "var(--fg)"];
-    for (var i = 0; i < 34; i++) {
-      var p = document.createElement("i"), ang = Math.random() * Math.PI * 2, dist = 90 + Math.random() * 150;
-      p.style.setProperty("--x", Math.cos(ang) * dist + "px"); p.style.setProperty("--y", Math.sin(ang) * dist * 0.8 - 30 + "px");
-      p.style.setProperty("--r", (Math.random() * 720 - 360) + "deg"); p.style.setProperty("--d", (Math.random() * 0.18) + "s");
-      p.style.setProperty("--c", colors[i % colors.length]); b.appendChild(p);
-    }
-  }
-  function showError(t) { $("err-text").textContent = t; setState("error"); }
-
-  var busy = false;
-  var stepItems = Array.prototype.slice.call(document.querySelectorAll("#steps li"));
-  var bar = $("bar");
-  function paintDemo() { $("demo").classList.toggle("on", isDemo()); if (!isDemo() && user === DEMO_USER) user = null; renderAuth(); refresh(); }
-  window.addEventListener("hashchange", paintDemo); paintDemo();
-
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    if (busy) return;
-    if (form.site.value) { setState("done"); return; } 
-    if (!(nickOk() && srvOk() && ipOk(ipState.value) && consent.checked && authOk())) { refresh(); return; }
-    var left = cooldownLeft();
-    if (left && !isDemo()) { showError("Заявка уже отправлялась недавно. Подождите " + Math.ceil(left / 1000) + " сек. и повторите."); return; }
-
-    var rec = { nick: nickEl.value.trim(), server: chosen, ip: ipState.value, source: ipState.source, id: "AR-" + hex(6), time: Date.now(), user: user, note: noteEl.value.trim() };
-    busy = true;
-    setState("sending");
-    bar.classList.remove("full"); bar.firstElementChild.style.width = "0";
-    stepItems.forEach(function (li) { li.className = ""; }); stepItems[0].className = "on";
-    requestAnimationFrame(function () { requestAnimationFrame(function () { bar.firstElementChild.style.width = "88%"; }); });
-    card.scrollIntoView({ behavior: calm ? "auto" : "smooth", block: "start" });
-    var t1 = setTimeout(function () { stepItems[0].className = "ok"; stepItems[1].className = "on"; }, 800);
-    var t2 = setTimeout(function () { stepItems[1].className = "ok"; stepItems[2].className = "on"; }, 1700);
-
-    var started = Date.now();
-    var result = (isDemo() ? sleep(400) : post(rec)).then(function () { return { ok: true }; }, function (err) { return { ok: false, err: err }; });
-    result.then(function (r) {
-      return sleep(Math.max(0, MIN_SENDING_MS - (Date.now() - started))).then(function () { return r; });
-    }).then(function (r) {
-      clearTimeout(t1); clearTimeout(t2); busy = false;
-      if (r.ok) {
-        stepItems.forEach(function (li) { li.className = "ok"; }); bar.classList.add("full");
-        if (!isDemo()) { markSent(); histAdd(rec); }
-        return sleep(450).then(function () {
-          $("t-id").textContent = rec.id; $("t-nick").textContent = rec.nick; $("t-srv").textContent = label(rec.server);
-          $("t-ip").textContent = rec.ip;
-          $("t-time").textContent = new Date(rec.time).toLocaleString("ru-RU", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" });
-          $("t-note").textContent = isDemo() ? "Демо: ничего не отправлено" : "Передана администрации Arizona Games";
-          setState("done"); confetti();
-        });
-      }
-      var st = r.err && r.err.status, msg;
-      if (st === 429) msg = "Слишком много запросов. Подождите минуту и повторите.";
-      else if (st) msg = "Сервер заявок вернул ошибку (" + st + "). Повторите позже.";
-      else msg = "Не удалось связаться с сервером заявок. Проверьте соединение и повторите.";
-      showError(msg);
-    });
-  });
-
-  $("retry").addEventListener("click", function () { setState("form"); refresh(); });
-  $("again").addEventListener("click", function () {
-    var keep = ipState;
-    form.reset(); $("note-cnt").textContent = "0 / 300"; chosen = null; q.value = ""; renderList("");
-    ipState = keep; if (keep.source === "manual") { ipInput.value = keep.value; }
-    setState("form"); refresh();
-    if (!ipOk(ipState.value)) detect();
-  });
-
-  function copyText(btn, val, node, idle) {
-    function done() { btn.textContent = "Скопировано"; btn.classList.add("ok"); setTimeout(function () { btn.textContent = idle; btn.classList.remove("ok"); }, 1600); }
-    function fb() { var rg = document.createRange(); rg.selectNodeContents(node); var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(rg); }
-    try { navigator.clipboard.writeText(val).then(done, fb); } catch (err) { fb(); }
-  }
-  $("copy-id").addEventListener("click", function () { copyText($("copy-id"), $("t-id").textContent, $("t-id"), "Копировать номер"); });
-  $("copy-ds").addEventListener("click", function () { copyText($("copy-ds"), "m.vegas", $("dsname"), "Копировать"); });
-
-  $("year").textContent = new Date().getFullYear();
-  user = loadUser();
-  handleReturn().then(function () {
-    renderAuth(); applySaved();
-    if (location.hash === "#profile" && user) { var c = $("profile"); if (c && c.scrollIntoView) c.scrollIntoView(); }
-  });
-  detect();
-})();
-</script>
+  <div class="footer">
+    <span>Arizona RP · Vegas+</span>
+    <span>Спасибо за терпение — вернёмся совсем скоро</span>
+  </div>
+</main>
 
 </body>
 </html>
